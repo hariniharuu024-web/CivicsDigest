@@ -1,0 +1,10 @@
+{
+  "agenda_items": 8,
+  "approved_items": 8,
+  "claims_total": 35,
+  "claims_supported": 35,
+  "final_faithfulness_pct": 100.0,
+  "first_pass_faithfulness_pct": 91.4,
+  "verifier_retries": 1,
+  "alerts_sent": 4
+}
